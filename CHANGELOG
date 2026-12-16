@@ -1,6 +1,7 @@
 Version 0.6.2 (2026-12-16)
 --------------------------
 Add Greptile change management config
+Fix AWS provider version in default-postgres example
 
 Version 0.6.1 (2026-12-15)
 --------------------------
